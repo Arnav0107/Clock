@@ -1,0 +1,79 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0f172a;
+    color: #e5e7eb;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+
+}
+
+.clock{
+    width: 250px;
+    height: 250px;
+    border: 8px solid #38bdf8;
+    border-radius: 50%;
+    position: relative;
+    background: #020617;
+}
+
+
+.center {
+  width: 10px;
+  height: 10px;
+  background: #38bdf8;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+
+.hand {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom;
+  transform: translateX(-50%) rotate(0deg);
+
+}
+.hour {
+  width: 6px;
+  height: 60px;
+  background: #e5e7eb;
+}
+
+.minute {
+  width: 4px;
+  height: 80px;
+  background: #94a3b8;
+}
+.second {
+  width: 2px;
+  height: 95px;
+  background: #ef4444;
+}
+
+
+.digital {
+    text-align: center;
+}
+
+.time {
+    font-size: 2.5rem;
+  letter-spacing: 2px;
+
+}
